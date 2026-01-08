@@ -1,0 +1,25 @@
+# Ignore all CSV files everywhere
+*.csv
+
+# Ignore all Excel files
+*.xlsx
+*.xls
+
+# Ignore all PDFs (and the folder likely containing downloaded PDFs)
+*.pdf
+downloaded_pdfs/
+
+# Ignore large output/data files
+*.jsonl
+UK_Legislation_Data_full.csv  # Specifically the huge one
+
+# Ignore output directories (they seem to contain processed data)
+outputs/
+outputs-single/
+outputs-test/
+
+# Ignore log files (large and regeneratable)
+*.log
+
+# Optional: Ignore key files if they contain sensitive info (e.g., PEM keys)
+*.pem
